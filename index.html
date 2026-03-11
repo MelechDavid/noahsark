@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noah's Ark Puzzle</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header>
+        <h1>Noah's Ark</h1>
+        <p>Help Noah the sheep fall safely, collect flowers, and reach the blue lettuce bowl.</p>
+      </header>
+
+      <section class="hud">
+        <div><strong>Level:</strong> <span id="level">1</span></div>
+        <div><strong>Score:</strong> <span id="score">0</span></div>
+        <div><strong>Flowers:</strong> <span id="flowers">0</span></div>
+        <button id="restartBtn" type="button">Restart Level</button>
+      </section>
+
+      <section id="board" class="board" aria-label="Noah's Ark game board"></section>
+
+      <p id="message" class="message">Click boxes to remove them. TNT explodes and can launch Noah!</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

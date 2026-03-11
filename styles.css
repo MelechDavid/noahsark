@@ -1,0 +1,130 @@
+:root {
+  --cell-size: 64px;
+  --bg: #f3f8ff;
+  --panel: #ffffff;
+  --line: #cdd8eb;
+  --text: #1f2a44;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 20% 20%, #ffffff 0, #e7f0ff 50%, #d4e5ff 100%);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.game-shell {
+  width: min(920px, 100%);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 14px 40px #5274ad33;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+header p {
+  margin: 0 0 14px;
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+button {
+  border: 0;
+  background: #365dff;
+  color: #fff;
+  padding: 9px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, var(--cell-size));
+  grid-template-rows: repeat(10, var(--cell-size));
+  width: fit-content;
+  border: 2px solid #a9bcde;
+  background: linear-gradient(#b7d5ff, #d2e6ff 40%, #eff6ff);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.cell {
+  width: var(--cell-size);
+  height: var(--cell-size);
+  border: 1px solid #b8cae7;
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+  user-select: none;
+  transition: transform 120ms ease;
+}
+
+.cell.clickable:hover {
+  transform: translateY(-1px);
+  cursor: pointer;
+}
+
+.box {
+  background: linear-gradient(180deg, #c89d6b, #a47644);
+}
+
+.tnt {
+  background: linear-gradient(180deg, #ff8d8d, #d64141);
+  color: #fff;
+  font-weight: 700;
+}
+
+.goal {
+  background: linear-gradient(180deg, #9de8ff, #3fa4ff);
+}
+
+.flower {
+  background: linear-gradient(180deg, #f1ecff, #d0b7ff);
+}
+
+.rock {
+  background: #64748b;
+}
+
+.noah {
+  filter: drop-shadow(0 3px 2px #30456755);
+}
+
+.message {
+  margin: 12px 2px 4px;
+  min-height: 24px;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --cell-size: 40px;
+  }
+
+  .cell {
+    font-size: 24px;
+  }
+}
